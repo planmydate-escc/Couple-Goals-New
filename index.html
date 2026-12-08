@@ -163,6 +163,165 @@ form{grid-template-columns:1fr}
 }
 @media(max-width:420px){.g3{grid-template-columns:1fr}}
 </style>
+<style id="xmas-theme">
+/* ============================================================
+   TEMA NATAL "Noel Emas"  (emerald · burgundy · emas champagne)
+   Aktif bila <html class="xmas">. Matikan lewat tombol ✦ di header
+   atau ubah XMAS_UNTIL di bagian skrip bawah.
+   ============================================================ */
+.xm-deco,.xm-greet,#snow{display:none}
+html.xmas .xm-deco{display:block}
+html.xmas .xm-greet{display:block}
+html.xmas #snow{display:block}
+
+.xm-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}
+.xm-toggle svg{width:16px;height:16px}
+.xm-toggle[hidden]{display:none!important}
+html:not(.xmas) .xm-toggle{color:var(--mut)}
+
+:root.xmas{
+ --bg:#0a1d17;--card:#112b22;--soft:#1a3a2f;--cream:#1d3a2e;
+ --pink:#e2bd72;--pink2:rgba(226,189,114,.7);--gold:#e8c987;
+ --ink:#f6edd8;--mut:#b4bfae;--line:rgba(226,189,114,.22);
+ --on:#1b1408;
+ color-scheme:dark}
+@media(prefers-color-scheme:dark){:root.xmas:not([data-theme="light"]){--bg:#0a1d17;--card:#112b22;--soft:#1a3a2f;--cream:#1d3a2e;--pink:#e2bd72;--pink2:rgba(226,189,114,.7);--gold:#e8c987;--ink:#f6edd8;--mut:#b4bfae;--line:rgba(226,189,114,.22)}}
+:root[data-theme="dark"].xmas{--bg:#0a1d17;--card:#112b22;--soft:#1a3a2f;--cream:#1d3a2e;--pink:#e2bd72;--pink2:rgba(226,189,114,.7);--gold:#e8c987;--ink:#f6edd8;--mut:#b4bfae;--line:rgba(226,189,114,.22)}
+
+html.xmas body{
+ background:
+  radial-gradient(900px 520px at 88% -8%,rgba(176,36,66,.36),transparent 62%),
+  radial-gradient(800px 480px at -5% 18%,rgba(226,189,114,.07),transparent 62%),
+  var(--bg);
+ scrollbar-color:#3b5a4b transparent}
+html.xmas ::selection{background:#e2bd72;color:#10261d}
+html.xmas ::placeholder{color:rgba(246,237,216,.42)}
+
+/* header */
+html.xmas header{border-bottom:0;box-shadow:0 1px 0 rgba(226,189,114,.32),0 10px 30px rgba(0,0,0,.25)}
+html.xmas .logo{color:var(--ink)}
+html.xmas nav button.on{border-bottom-color:var(--pink)}
+html.xmas .lang{background:rgba(226,189,114,.08);border-color:rgba(226,189,114,.4);color:var(--pink)}
+html.xmas .lang:hover{background:rgba(226,189,114,.16)}
+
+/* tombol */
+html.xmas .btn{background:linear-gradient(135deg,#f3dba0,#d9ac55 55%,#b9852f);border-color:#f0d493;color:var(--on);box-shadow:0 8px 22px rgba(217,172,85,.22);transition:filter .2s,transform .2s}
+html.xmas .btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
+html.xmas .btn.o{background:transparent;color:var(--pink);border-color:rgba(226,189,114,.6);box-shadow:none}
+html.xmas .btn.o:hover{background:rgba(226,189,114,.12)}
+html.xmas .tab.on,html.xmas .category-chip.on{background:linear-gradient(135deg,#f3dba0,#d9ac55);color:var(--on);border-color:#f0d493}
+html.xmas .heart{background:rgba(251,244,226,.94);color:#9b2335}
+
+/* kartu */
+html.xmas .card,html.xmas .venue-card,html.xmas .flow div{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0) 60%),var(--card);border-color:rgba(226,189,114,.24);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+html.xmas .pick:hover,html.xmas .venue-card:hover,html.xmas .item:hover{border-color:rgba(226,189,114,.7)}
+html.xmas .item{transition:transform .2s,border-color .2s}
+html.xmas .item:hover{transform:translateY(-3px)}
+html.xmas .pick .ic{width:54px;height:54px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(226,189,114,.45);background:rgba(226,189,114,.09);font-size:24px}
+html.xmas .tag,html.xmas .badge{background:rgba(226,189,114,.12);color:var(--ink);border:1px solid rgba(226,189,114,.22)}
+html.xmas .p-est{border-color:rgba(226,189,114,.7)}
+html.xmas .p-prod{background:rgba(226,189,114,.14);color:var(--gold)}
+html.xmas .partnerbox{border-color:rgba(226,189,114,.6)}
+html.xmas .av{border:2px solid rgba(226,189,114,.7);background:var(--soft)}
+html.xmas .tier.hot{border:1.5px solid rgba(226,189,114,.85);box-shadow:0 0 0 4px rgba(226,189,114,.08),0 14px 34px rgba(0,0,0,.3)}
+html.xmas h2::after{content:"";display:block;width:72px;height:1px;margin-top:12px;background:linear-gradient(90deg,#e2bd72,transparent)}
+html.xmas select,html.xmas input,html.xmas textarea{border-color:rgba(226,189,114,.3)}
+html.xmas .cat-overlay,html.xmas .cat-ov{background:rgba(3,12,9,.78)}
+
+/* ============ HERO (satu momen utama) ============ */
+html.xmas .hero{
+ position:relative;overflow:hidden;padding:96px 44px 48px;
+ background:
+  radial-gradient(circle 16px at 71% 66%,rgba(255,226,170,.30),transparent),
+  radial-gradient(circle 10px at 58% 84%,rgba(255,226,170,.22),transparent),
+  radial-gradient(circle 22px at 92% 58%,rgba(255,226,170,.18),transparent),
+  radial-gradient(circle 12px at 40% 74%,rgba(255,226,170,.16),transparent),
+  radial-gradient(circle 700px at 88% 8%,rgba(226,189,114,.20),transparent 62%),
+  radial-gradient(circle 460px at 80% 55%,rgba(255,112,140,.26),transparent 70%),
+  radial-gradient(circle 520px at 0% 100%,rgba(0,0,0,.18),transparent 70%),
+  linear-gradient(135deg,#9a1d3a 0%,#76152f 50%,#52102a 100%);
+ border:1px solid rgba(226,189,114,.35);
+ box-shadow:0 30px 70px rgba(0,0,0,.45)}
+html.xmas .hero::before{content:"";position:absolute;inset:10px;border:1px solid rgba(226,189,114,.6);border-radius:20px;pointer-events:none;z-index:3}
+html.xmas .hero::after{content:"";position:absolute;inset:15px;border:1px solid rgba(226,189,114,.2);border-radius:16px;pointer-events:none;z-index:3}
+html.xmas .hero>div:not(.xm-deco){position:relative;z-index:4}
+html.xmas .hero h1{color:#fbf2dc;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+html.xmas .hero p{color:rgba(251,242,220,.84)}
+html.xmas .hero-tag{display:none}
+html.xmas .xm-greet{font-family:'Pinyon Script',cursive;font-size:clamp(30px,4.4vw,42px);line-height:1.1;color:#ecc979;margin:0;text-shadow:0 0 22px rgba(236,201,121,.35)}
+html.xmas .polaroid{background:#fbf4e2;box-shadow:0 22px 46px rgba(0,0,0,.55),0 0 0 1px rgba(226,189,114,.55);position:relative}
+html.xmas .polaroid .script{color:#8c1d2f}
+html.xmas .polaroid::after{content:"✦";position:absolute;right:-12px;bottom:-12px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:16px;color:#4a2f08;background:radial-gradient(circle at 35% 30%,#fff0c2,#d9a94a 60%,#8a5f1c);box-shadow:0 6px 14px rgba(0,0,0,.4)}
+
+.xm-deco{position:absolute;inset:0 0 auto 0;height:130px;z-index:2;pointer-events:none;overflow:hidden}
+.xm-lights,.xm-lights i{position:absolute;left:0;right:0;top:0;height:46px;background-repeat:repeat-x;background-size:240px 46px}
+.xm-lights{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 46'><defs><radialGradient id='g'><stop offset='0' stop-color='%23ffd98a' stop-opacity='.65'/><stop offset='1' stop-color='%23ffd98a' stop-opacity='0'/></radialGradient></defs><path d='M0,2 Q120,44 240,2' fill='none' stroke='%23b8914a' stroke-width='1.1'/><rect x='18.8' y='9.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='20.0' cy='16.4' rx='3.2' ry='4.6' fill='%23b79a5c' opacity='0.55'/><rect x='58.8' y='18.8' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='60.0' cy='25.8' rx='3.2' ry='4.6' fill='%23b79a5c' opacity='0.55'/><rect x='98.8' y='23.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='100.0' cy='30.4' rx='3.2' ry='4.6' fill='%23b79a5c' opacity='0.55'/><rect x='138.8' y='23.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='140.0' cy='30.4' rx='3.2' ry='4.6' fill='%23b79a5c' opacity='0.55'/><rect x='178.8' y='18.8' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='180.0' cy='25.8' rx='3.2' ry='4.6' fill='%23b79a5c' opacity='0.55'/><rect x='218.8' y='9.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='220.0' cy='16.4' rx='3.2' ry='4.6' fill='%23b79a5c' opacity='0.55'/></svg>")}
+.xm-lights i{display:block;opacity:0}
+.xm-lights .a{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 46'><defs><radialGradient id='g'><stop offset='0' stop-color='%23ffd98a' stop-opacity='.65'/><stop offset='1' stop-color='%23ffd98a' stop-opacity='0'/></radialGradient></defs><circle cx='20.0' cy='16.4' r='12' fill='url(%23g)'/><rect x='18.8' y='9.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='20.0' cy='16.4' rx='3.2' ry='4.6' fill='%23ffe7b0' opacity='1'/><circle cx='100.0' cy='30.4' r='12' fill='url(%23g)'/><rect x='98.8' y='23.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='100.0' cy='30.4' rx='3.2' ry='4.6' fill='%23ffe7b0' opacity='1'/><circle cx='180.0' cy='25.8' r='12' fill='url(%23g)'/><rect x='178.8' y='18.8' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='180.0' cy='25.8' rx='3.2' ry='4.6' fill='%23ffe7b0' opacity='1'/></svg>");animation:xmTw 3.4s ease-in-out infinite alternate}
+.xm-lights .b{background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 46'><defs><radialGradient id='g'><stop offset='0' stop-color='%23ffd98a' stop-opacity='.65'/><stop offset='1' stop-color='%23ffd98a' stop-opacity='0'/></radialGradient></defs><circle cx='60.0' cy='25.8' r='12' fill='url(%23g)'/><rect x='58.8' y='18.8' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='60.0' cy='25.8' rx='3.2' ry='4.6' fill='%23fff3d6' opacity='1'/><circle cx='140.0' cy='30.4' r='12' fill='url(%23g)'/><rect x='138.8' y='23.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='140.0' cy='30.4' rx='3.2' ry='4.6' fill='%23fff3d6' opacity='1'/><circle cx='220.0' cy='16.4' r='12' fill='url(%23g)'/><rect x='218.8' y='9.4' width='2.4' height='3' rx='.6' fill='%23a8802f'/><ellipse cx='220.0' cy='16.4' rx='3.2' ry='4.6' fill='%23fff3d6' opacity='1'/></svg>");animation:xmTw 3.4s ease-in-out -1.7s infinite alternate}
+@keyframes xmTw{0%{opacity:.15}100%{opacity:1}}
+.xm-orn{position:absolute;top:0;transform-origin:50% 0;margin-left:-16px;animation:xmSway var(--du,6s) ease-in-out var(--dl,0s) infinite alternate;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+.xm-orn svg{display:block}
+@keyframes xmSway{0%{transform:rotate(-2.6deg)}100%{transform:rotate(2.6deg)}}
+
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:8;pointer-events:none}
+
+@media(max-width:760px){
+ html.xmas .hero{padding:92px 24px 30px}
+ html.xmas .xm-orn:nth-child(n+4){display:none}
+ .xm-orn{margin-left:-14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .xm-lights .a{animation:none;opacity:.9}.xm-lights .b{animation:none;opacity:.55}
+ .xm-orn{animation:none}
+ html.xmas .btn,html.xmas .item{transition:none}
+}
+</style>
+<style id="xmas-mascot">
+/* ===== Maskot Natal 2026 + footer ===== */
+.site-foot{border-top:1px solid var(--line);margin-top:8px}
+.foot-in{max-width:1080px;margin:auto;padding:26px 20px 30px;display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;color:var(--mut);font-size:13px}
+.foot-brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:600;color:var(--ink)}
+
+.xm-mascot,.xm-closing{display:none}
+html.xmas .polaroid{display:none}
+html.xmas .xm-mascot{display:block;position:relative;z-index:4;margin:0 -28px 0 0;justify-self:end;align-self:center;min-width:0;width:calc(100% + 56px);max-width:none}
+html.xmas .xm-mascot::before{content:"";position:absolute;left:50%;top:46%;width:125%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,150,172,.38),transparent);z-index:-1;pointer-events:none}
+html.xmas .xm-mascot::after{content:"";position:absolute;left:22%;right:22%;bottom:-2px;height:16px;border-radius:50%;background:radial-gradient(closest-side,rgba(40,0,12,.45),transparent);z-index:-1}
+html.xmas .xm-mascot img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;object-position:50% 50%}
+html.xmas .xm-orn:nth-child(n+4){display:none}
+
+html.xmas .xm-closing{display:block;position:relative;overflow:hidden;margin:64px 0 28px;padding:44px 24px 52px;text-align:center;border-radius:28px;color:#6e1a2c;
+ background:radial-gradient(560px 280px at 50% 0%,rgba(255,196,214,.6),transparent 72%),radial-gradient(420px 240px at 100% 100%,rgba(255,196,214,.4),transparent 70%),#fbf3e4;
+ box-shadow:0 24px 56px rgba(0,0,0,.35)}
+html.xmas .xm-closing::before,html.xmas .xm-closing::after{content:"✦";position:absolute;color:#eba3ba;opacity:.8;font-size:16px}
+html.xmas .xm-closing::before{top:26px;left:9%}
+html.xmas .xm-closing::after{bottom:30px;right:10%;font-size:12px}
+.xm-stage{position:relative;width:min(300px,80%);margin:0 auto}
+.xm-stage::after{content:"";position:absolute;left:24%;right:24%;bottom:-2px;height:16px;border-radius:50%;background:radial-gradient(closest-side,rgba(110,26,44,.22),transparent);z-index:0}
+.xm-stage img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.xm-rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:30px auto 14px;max-width:220px;color:#c9506d}
+.xm-rule span{flex:1;height:1px;background:linear-gradient(90deg,transparent,#e9a7bd)}
+.xm-rule span:last-child{background:linear-gradient(90deg,#e9a7bd,transparent)}
+.xm-rule i{font-style:normal;font-size:15px}
+html.xmas .xm-closing h2{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(38px,6.4vw,58px);line-height:1.08;margin:0 0 10px;color:#8e1b36}
+html.xmas .xm-closing h2::after{display:none}
+html.xmas .xm-closing p{margin:0 auto;max-width:34ch;font-size:16px;color:#8a5565}
+
+@media(max-width:760px){
+ html.xmas .xm-mascot{margin:8px auto 0;width:100%;max-width:340px;justify-self:center}
+ html.xmas .xm-closing{margin-top:48px;padding:36px 18px 44px}
+}
+</style>
+<script>
+/* ====== TEMA NATAL: pengaturan ======
+   XMAS_UNTIL = tanggal terakhir tema tampil (format YYYY-MM-DD). Setelah tanggal ini web otomatis kembali ke tema pink
+   dan tombol ✦ disembunyikan. Hapus/ubah sesuai kebutuhan. */
+const XMAS_UNTIL='2027-01-06';
+const XMAS_LIVE=(()=>{try{const d=new Date(),n=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');return n<=XMAS_UNTIL}catch(e){return true}})();
+function xmasWanted(){try{return localStorage.getItem('pmd_xmas')!=='off'}catch(e){return true}}
+if(XMAS_LIVE&&xmasWanted())document.documentElement.classList.add('xmas');
+</script>
 <script>
 /* ====== GOOGLE ANALYTICS 4 (statistik pengunjung) ======
    Isi GA_ID dengan ID pengukuran dari GA4 (bentuknya G-XXXXXXXXXX).
@@ -181,8 +340,9 @@ if(GA_ON){
 <body>
 <header><div class="bar"><button class="logo" onclick="go('home')">Plan My Date <img class="logo-mark" src="logo%20PlanMyDate.png" alt="" onerror="this.outerHTML='<span class=&quot;script&quot; style=&quot;font-size:20px&quot;>♡</span>'"></button>
 <nav id="nav"></nav>
-<div class="right"><button class="lang" id="langbtn" onclick="toggleLang()" aria-label="Language / Bahasa"></button><button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div></div></header>
+<div class="right"><button class="lang xm-toggle" id="xmbtn" type="button" aria-pressed="true" onclick="toggleXmas()"><svg viewBox='0 0 24 24' fill='currentColor' aria-hidden='true'><path d='M12 1.5l2.6 7.1 7.4.4-5.8 4.6 2 7.2L12 16.7 5.8 20.8l2-7.2L2 9l7.4-.4z'/></svg></button><button class="lang" id="langbtn" onclick="toggleLang()" aria-label="Language / Bahasa"></button><button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div></div></header>
 <main id="app"></main>
+<footer class="site-foot"><div class="foot-in"><span class="foot-brand">Plan My Date</span><span>Pontianak, Indonesia · © 2026</span></div></footer>
 <script>
 /* ====== PENGATURAN ====== */
 // Isi nomor WhatsApp dengan format internasional tanpa + atau 0 di depan, contoh: '6281234567890'
@@ -256,10 +416,10 @@ tg_cafe:'Kafe',tg_popular:'Populer',tg_outdoor:'Outdoor',tg_park:'Taman',tg_flow
 kind_date:'Kencan',kind_gift:'Hadiah',fav:'Favorit',menu:'Menu',
 tg_coffee:'Coffee Shop',role_coffee:'Mitra Coffee Shop / Restoran',per_item:'/ menu',cat_btn:'Lihat Katalog',cat_open:'Buka di tab baru ↗',cat_close:'Tutup',cat_note:'Semua menu bisa dipesan di lokasi yang sama.',cat_mob:'Buka katalog PDF di tab baru agar mudah dibaca dan di-zoom.',
 hr:'jam',g_none:'Tanpa hadiah',g_acrylic:'Akrilik custom (Oh Jemari)',g_flowers:'Bunga (Bloomcha)',g_both:'Akrilik + Bunga',r_flowers:'Bunga',r_when:'Jadwal',
-n_favs:'Favorit',favs_h:'Favoritku',favs_p:'Tempat dan hadiah yang kamu simpan. Kirim ke kami lewat WhatsApp supaya kami bantu merencanakannya.',favs_empty:'Belum ada favorit. Tekan ♡ pada kartu untuk menyimpannya.',favs_send:'Kirim Favorit via WhatsApp',favs_wa:'Halo Plan My Date, ini favorit saya: {l}. Tolong bantu rencanakan.',fav_add:'♡ Simpan ke favorit',fav_saved:'♥ Tersimpan di favorit',f_date:'Tanggal',f_time:'Jam',
+n_favs:'Favorit',xm_greet:'Selamat Natal & Tahun Baru',xm_mascot_alt:'Maskot Natal Plan My Date 2026: dua karakter berpasangan dengan topi Santa dan syal',xm_tip_on:'Matikan tema Natal',xm_tip_off:'Nyalakan tema Natal',favs_h:'Favoritku',favs_p:'Tempat dan hadiah yang kamu simpan. Kirim ke kami lewat WhatsApp supaya kami bantu merencanakannya.',favs_empty:'Belum ada favorit. Tekan ♡ pada kartu untuk menyimpannya.',favs_send:'Kirim Favorit via WhatsApp',favs_wa:'Halo Plan My Date, ini favorit saya: {l}. Tolong bantu rencanakan.',fav_add:'♡ Simpan ke favorit',fav_saved:'♥ Tersimpan di favorit',f_date:'Tanggal',f_time:'Jam',
 },
 en:{
-n_home:'Home',n_explore:'Explore',n_plan:'Plan Your Date',n_partners:'Partners',n_about:'About',
+xm_greet:'Merry Christmas & Happy New Year',xm_mascot_alt:'Plan My Date Christmas 2026 mascots: two characters in Santa hats and scarves, side by side',xm_tip_on:'Turn off Christmas theme',xm_tip_off:'Turn on Christmas theme',n_home:'Home',n_explore:'Explore',n_plan:'Plan Your Date',n_partners:'Partners',n_about:'About',
 h_tag:'Your perfect date, made easy',h_title:'Plan Better Dates, Create More Memories.',
 h_p:'Find the right place, activity, or gift for your special moment, and let us help you plan it your way.',
 h_cta:'Plan Your Date',h_alt:'A couple enjoying a romantic sunset',
@@ -521,14 +681,21 @@ function waPlanMsg(f,pkg){
 }
 
 const V={
-home(){return `<section class="hero"><div><div class="script" style="font-size:24px">${t('h_tag')}</div><h1>${t('h_title')}</h1><p>${t('h_p')}</p><button class="btn" onclick="go('plan')">${t('h_cta')}</button></div>
- <div class="polaroid" style="width:100%;max-width:320px;min-width:0;justify-self:center"><div class="ph"><img src="foto-senja.jpg" onerror="this.style.display='none'" alt="${t('h_alt')}"></div><span class="script">Good Dates, Happier Us</span></div></section>
+home(){return `<section class="hero"><div class="xm-deco" aria-hidden="true"><span class='xm-orn' style='left:7%;--dl:0s;--du:6.2s'><svg width='30' height='64' viewBox='0 0 30 64'><defs><radialGradient id='ob1' cx='35%' cy='30%' r='75%'><stop offset='0' stop-color='#fff0c2'/><stop offset='.55' stop-color='#d9a94a'/><stop offset='1' stop-color='#805a1b'/></radialGradient></defs><line x1='15.0' y1='0' x2='15.0' y2='30' stroke='#c9a45c' stroke-width='1'/><rect x='12.0' y='29' width='6' height='5' rx='1.2' fill='#d9b866'/><circle cx='15.0' cy='47.0' r='13.0' fill='url(#ob1)'/><ellipse cx='10.71' cy='41.54' rx='2.86' ry='1.69' fill='#fff' opacity='.55' transform='rotate(-30 10.71 41.54)'/><path d='M3.039999999999999,48.56 Q15.0,52.46 26.96,48.56' fill='none' stroke='#f3dca0' stroke-width='.9' opacity='.7'/></svg></span><span class='xm-orn' style='left:24%;--dl:1.3s;--du:7.4s'><svg width='34' height='90' viewBox='0 0 34 90'><defs><radialGradient id='ob2' cx='35%' cy='30%' r='75%'><stop offset='0' stop-color='#77d1a6'/><stop offset='.55' stop-color='#1e6a4c'/><stop offset='1' stop-color='#0b3427'/></radialGradient></defs><line x1='17.0' y1='0' x2='17.0' y2='52' stroke='#c9a45c' stroke-width='1'/><rect x='14.0' y='51' width='6' height='5' rx='1.2' fill='#d9b866'/><circle cx='17.0' cy='71.0' r='15.0' fill='url(#ob2)'/><ellipse cx='12.05' cy='64.7' rx='3.3' ry='1.9500000000000002' fill='#fff' opacity='.55' transform='rotate(-30 12.05 64.7)'/><path d='M3.1999999999999993,72.8 Q17.0,77.3 30.8,72.8' fill='none' stroke='#f3dca0' stroke-width='.9' opacity='.7'/></svg></span><span class='xm-orn' style='left:46%;--dl:2.1s;--du:5.8s'><svg width='28' height='66' viewBox='0 0 28 66'><defs><radialGradient id='ob3' cx='35%' cy='30%' r='75%'><stop offset='0' stop-color='#ffffff'/><stop offset='.55' stop-color='#ecdcc0'/><stop offset='1' stop-color='#a89674'/></radialGradient></defs><line x1='14.0' y1='0' x2='14.0' y2='34' stroke='#c9a45c' stroke-width='1'/><rect x='11.0' y='33' width='6' height='5' rx='1.2' fill='#d9b866'/><circle cx='14.0' cy='50.0' r='12.0' fill='url(#ob3)'/><ellipse cx='10.04' cy='44.96' rx='2.64' ry='1.56' fill='#fff' opacity='.55' transform='rotate(-30 10.04 44.96)'/><path d='M2.959999999999999,51.44 Q14.0,55.04 25.04,51.44' fill='none' stroke='#f3dca0' stroke-width='.9' opacity='.7'/></svg></span><span class='xm-orn' style='left:66%;--dl:0.6s;--du:6.8s'><svg width='36' height='98' viewBox='0 0 36 98'><defs><radialGradient id='ob4' cx='35%' cy='30%' r='75%'><stop offset='0' stop-color='#fff0c2'/><stop offset='.55' stop-color='#d9a94a'/><stop offset='1' stop-color='#805a1b'/></radialGradient></defs><line x1='18.0' y1='0' x2='18.0' y2='58' stroke='#c9a45c' stroke-width='1'/><rect x='15.0' y='57' width='6' height='5' rx='1.2' fill='#d9b866'/><circle cx='18.0' cy='78.0' r='16.0' fill='url(#ob4)'/><ellipse cx='12.719999999999999' cy='71.28' rx='3.52' ry='2.08' fill='#fff' opacity='.55' transform='rotate(-30 12.719999999999999 71.28)'/><path d='M3.2799999999999994,79.92 Q18.0,84.72 32.72,79.92' fill='none' stroke='#f3dca0' stroke-width='.9' opacity='.7'/></svg></span><span class='xm-orn' style='left:84%;--dl:1.9s;--du:6.0s'><svg width='30' height='70' viewBox='0 0 30 70'><defs><radialGradient id='ob5' cx='35%' cy='30%' r='75%'><stop offset='0' stop-color='#77d1a6'/><stop offset='.55' stop-color='#1e6a4c'/><stop offset='1' stop-color='#0b3427'/></radialGradient></defs><line x1='15.0' y1='0' x2='15.0' y2='36' stroke='#c9a45c' stroke-width='1'/><rect x='12.0' y='35' width='6' height='5' rx='1.2' fill='#d9b866'/><circle cx='15.0' cy='53.0' r='13.0' fill='url(#ob5)'/><ellipse cx='10.71' cy='47.54' rx='2.86' ry='1.69' fill='#fff' opacity='.55' transform='rotate(-30 10.71 47.54)'/><path d='M3.039999999999999,54.56 Q15.0,58.46 26.96,54.56' fill='none' stroke='#f3dca0' stroke-width='.9' opacity='.7'/></svg></span><div class="xm-lights"><i class="a"></i><i class="b"></i></div></div><div><div class="xm-greet">${t('xm_greet')}</div><div class="script hero-tag" style="font-size:24px">${t('h_tag')}</div><h1>${t('h_title')}</h1><p>${t('h_p')}</p><button class="btn" onclick="go('plan')">${t('h_cta')}</button></div>
+ <div class="polaroid" style="width:100%;max-width:320px;min-width:0;justify-self:center"><div class="ph"><img src="foto-senja.jpg" onerror="this.style.display='none'" alt="${t('h_alt')}"></div><span class="script">Good Dates, Happier Us</span></div>
+ <figure class="xm-mascot"><img src="Opening_maskot.gif" alt="${t('xm_mascot_alt')}" width="724" height="241" fetchpriority="high"></figure></section>
  <div class="flow">${[1,2,3,4,5].map(n=>`<div>${t('f'+n)}<small>${t('f'+n+'s')}</small></div>`).join('')}</div>
  <h2>${t('help')}</h2><div class="grid g3 picks">
  <button class="card pick" onclick="S.cat='all';go('explore')"><div class="ic">🍽️</div><h3>${t('pk_date')}</h3><p>${t('pk_date_s')}</p></button>
  <button class="card pick" onclick="S.cat='gift';go('explore')"><div class="ic">🎁</div><h3>${t('pk_gift')}</h3><p>${t('pk_gift_s')}</p></button>
  <button class="card pick" onclick="go('plan')"><div class="ic">💬</div><h3>${t('pk_cons')}</h3><p>${t('pk_cons_s')}</p></button></div>
- <h2>${t('partners_h')}</h2><div class="partners">${P.map(p=>`<button class="pt" onclick="go('partners')"><div class="av">${avatar(p)}</div><b>${p.n}</b><small>${t(p.role)}</small></button>`).join('')}</div>`},
+ <h2>${t('partners_h')}</h2><div class="partners">${P.map(p=>`<button class="pt" onclick="go('partners')"><div class="av">${avatar(p)}</div><b>${p.n}</b><small>${t(p.role)}</small></button>`).join('')}</div>
+ <section class="xm-closing" aria-labelledby="xmClosingH">
+  <div class="xm-stage"><img src="Closing_maskot.gif" alt="${t('xm_mascot_alt')}" width="724" height="241" loading="lazy"></div>
+  <div class="xm-rule" aria-hidden="true"><span></span><i>♡</i><span></span></div>
+  <h2 id="xmClosingH">Made with Love This Christmas</h2>
+  <p>Creating sweeter moments, one date at a time.</p>
+ </section>`},
 
 explore(){
  const matchesCategory=i=>{
@@ -668,6 +835,37 @@ function render(){
 }
 render();
 trackView(S.view);
+</script>
+<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+/* ====== TEMA NATAL: salju, tombol, meta ====== */
+(function(){
+ const root=document.documentElement,btn=document.getElementById('xmbtn'),cv=document.getElementById('snow'),meta=document.querySelector('meta[name="theme-color"]');
+ const reduce=matchMedia('(prefers-reduced-motion:reduce)');
+ let raf=0,flakes=[],W=0,H=0,ctx=cv.getContext('2d'),dpr=1;
+ function tr(k){try{return T[S.lang][k]}catch(e){return ''}}
+ function label(){const on=root.classList.contains('xmas');btn.setAttribute('aria-pressed',on);const s=tr(on?'xm_tip_on':'xm_tip_off');btn.title=s;btn.setAttribute('aria-label',s)}
+ function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  const n=Math.round(Math.min(90,Math.max(28,W/16)));while(flakes.length<n)flakes.push(make(true));flakes.length=n}
+ function make(init){const r=Math.random()*2.6+.8;return{x:Math.random()*W,y:init?Math.random()*H:-8,r:r,v:r*.22+.28,d:Math.random()*6.28,s:Math.random()*.012+.004,o:Math.random()*.45+.35}}
+ function frame(){ctx.clearRect(0,0,W,H);
+  for(const f of flakes){f.y+=f.v;f.d+=f.s;f.x+=Math.sin(f.d)*.35;if(f.y>H+8){Object.assign(f,make(false));f.x=Math.random()*W}
+   ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fillStyle='rgba(255,250,238,'+f.o+')';ctx.shadowColor='rgba(255,236,190,.6)';ctx.shadowBlur=f.r*3;ctx.fill()}
+  raf=requestAnimationFrame(frame)}
+ function start(){stop();if(!root.classList.contains('xmas')||reduce.matches||document.hidden)return;size();raf=requestAnimationFrame(frame)}
+ function stop(){cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,cv.width,cv.height)}
+ function apply(on){
+  root.classList.toggle('xmas',on);
+  if(meta)meta.setAttribute('content',on?'#0a1d17':'#e5628a');
+  label();start()}
+ window.toggleXmas=function(){const on=!root.classList.contains('xmas');try{localStorage.setItem('pmd_xmas',on?'on':'off')}catch(e){}apply(on)};
+ if(!XMAS_LIVE){root.classList.remove('xmas');btn.hidden=true}
+ apply(root.classList.contains('xmas')&&XMAS_LIVE);
+ addEventListener('resize',()=>{if(raf)size()});
+ document.addEventListener('visibilitychange',start);
+ reduce.addEventListener&&reduce.addEventListener('change',start);
+ new MutationObserver(label).observe(root,{attributes:true,attributeFilter:['lang']});
+})();
 </script>
 </body>
 </html>

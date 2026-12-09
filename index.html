@@ -801,7 +801,7 @@ detail(){
   const harmonyMap='https://www.google.com/maps/place/Hotel+Harmony+In+%26+Karaoke/@-0.0925676,109.3445931,767m/data=!3m1!1e3!4m9!3m8!1s0x2e1d59f0f17b4697:0xa64e6d9d09e62adf!5m2!4m1!1i2!8m2!3d-0.092573!4d109.347168!16s%2Fg%2F1pztq3wq4?entry=ttu';
   const igName=i.id===2?'Hotel Harmony Inn':i.n;
   const mainImg=`<div class="img" style="background:linear-gradient(135deg,${i.bg})">${im?`<img src="${src(im)}" alt="${esc(i.n)}" onerror="this.outerHTML='${i.e}'">`:i.e}</div>`;
-  const leftCol=i.inner?`<div>${mainImg}<div class="experience-photo" style="height:240px;margin-top:14px"><img src="${src(i.inner)}" alt="${esc(i.n)}" onerror="this.parentNode.style.display='none'"></div></div>`:mainImg;
+  const leftCol=i.inner?`<div>${mainImg}<div class="experience-photo" style="height:auto;margin-top:14px"><img src="${src(i.inner)}" alt="${esc(i.n)}" style="height:auto;object-fit:contain" onerror="this.parentNode.style.display='none'"></div></div>`:mainImg;
   const backTo=i.csc?'cozyCafe':'explore';
   const backLbl=i.csc?'← '+t('cozy_h'):t('back');
   return `<button class="loc" style="cursor:pointer;background:none;border:0;color:var(--mut);padding:0;font-size:14px" onclick="go('${backTo}')">${backLbl}</button>

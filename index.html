@@ -360,6 +360,11 @@ const ATMOS_IG='https://www.instagram.com/atmosbrew/';
 const ATMOS_LOGO='atmos logo.jpg';
 // Titik lokasi: alamat Borneo Hotel Pontianak (dari halaman terakhir menu). Ganti dengan link Google Maps sendiri jika ada.
 const ATMOS_MAP='https://www.google.com/maps/search/?api=1&query=Borneo+Hotel+Pontianak%2C+Jl.+Merdeka+Barat+No.+428%2C+Pontianak';
+// Cozy Café Date: mitra Rigu Ragi dan Rumah Kita.
+const RR_IG='https://www.instagram.com/riguragi.id/';
+const RR_MAP='https://maps.app.goo.gl/jKtxPkWsFd2iY57g7';
+const RK_IG='https://www.instagram.com/halo.rumahkita/';
+const RK_MAP='https://maps.app.goo.gl/PSChzfQeKE8PZ5xz6';
 
 /* ====== TEKS ID / EN ====== */
 const T={
@@ -417,6 +422,7 @@ kind_date:'Kencan',kind_gift:'Hadiah',fav:'Favorit',menu:'Menu',
 tg_coffee:'Coffee Shop',role_coffee:'Mitra Coffee Shop / Restoran',per_item:'/ menu',cat_btn:'Lihat Katalog',cat_open:'Buka di tab baru ↗',cat_close:'Tutup',cat_note:'Semua menu bisa dipesan di lokasi yang sama.',cat_mob:'Buka katalog PDF di tab baru agar mudah dibaca dan di-zoom.',
 hr:'jam',g_none:'Tanpa hadiah',g_acrylic:'Akrilik custom (Oh Jemari)',g_flowers:'Bunga (Bloomcha)',g_both:'Akrilik + Bunga',r_flowers:'Bunga',r_when:'Jadwal',
 n_favs:'Favorit',xm_greet:'Selamat Natal & Tahun Baru',xm_mascot_alt:'Maskot Natal Plan My Date 2026: dua karakter berpasangan dengan topi Santa dan syal',xm_tip_on:'Matikan tema Natal',xm_tip_off:'Nyalakan tema Natal',favs_h:'Favoritku',favs_p:'Tempat dan hadiah yang kamu simpan. Kirim ke kami lewat WhatsApp supaya kami bantu merencanakannya.',favs_empty:'Belum ada favorit. Tekan ♡ pada kartu untuk menyimpannya.',favs_send:'Kirim Favorit via WhatsApp',favs_wa:'Halo Plan My Date, ini favorit saya: {l}. Tolong bantu rencanakan.',fav_add:'♡ Simpan ke favorit',fav_saved:'♥ Tersimpan di favorit',f_date:'Tanggal',f_time:'Jam',
+cozy_h:'Cozy Café Date',cozy_p:'Pilih coffee shop & café yang paling cocok untuk kencan santaimu.',cozy_choose:'Pilih tempat kencan',cozy_note:'Setiap mitra mengelola menu dan harganya sendiri, dengan harga per item. Buka detail masing-masing tempat untuk melihat menu lengkapnya.',cs_cafe:'Coffee Shop & Café',role_cscafe:'Mitra Coffee Shop & Café',view_menu:'Lihat Menu',dine_h:'Informasi Dine-in',
 },
 en:{
 xm_greet:'Merry Christmas & Happy New Year',xm_mascot_alt:'Plan My Date Christmas 2026 mascots: two characters in Santa hats and scarves, side by side',xm_tip_on:'Turn off Christmas theme',xm_tip_off:'Turn on Christmas theme',n_home:'Home',n_explore:'Explore',n_plan:'Plan Your Date',n_partners:'Partners',n_about:'About',
@@ -472,15 +478,11 @@ kind_date:'Date',kind_gift:'Gift',fav:'Favorite',menu:'Menu',
 tg_coffee:'Coffee Shop',role_coffee:'Coffee Shop / Restaurant Partner',per_item:'/ item',cat_btn:'View Catalog',cat_open:'Open in new tab ↗',cat_close:'Close',cat_note:'All menus can be ordered at the same location.',cat_mob:'Open the PDF catalog in a new tab so it is easy to read and zoom.',
 hr:'hour',g_none:'No gift',g_acrylic:'Custom acrylic (Oh Jemari)',g_flowers:'Flowers (Bloomcha)',g_both:'Acrylic + Flowers',r_flowers:'Flowers',r_when:'Schedule',
 n_favs:'Favorites',favs_h:'My Favorites',favs_p:'Places and gifts you saved. Send them to us on WhatsApp and we will help plan it.',favs_empty:'No favorites yet. Tap ♡ on a card to save it.',favs_send:'Send Favorites via WhatsApp',favs_wa:'Hi Plan My Date, these are my favorites: {l}. Please help me plan.',fav_add:'♡ Save to favorites',fav_saved:'♥ Saved to favorites',f_date:'Date',f_time:'Time',
+cozy_h:'Cozy Café Date',cozy_p:'Choose the coffee shop & café that best suits your relaxed date.',cozy_choose:'Choose your date venue',cozy_note:'Each partner manages its own menu and prices, priced per item. Open each venue for the full menu.',cs_cafe:'Coffee Shop & Café',role_cscafe:'Coffee Shop & Café Partner',view_menu:'View Menu',dine_h:'Dine-in Information',
 }};
 
-/* ====== DATA (hanya 3 mitra resmi) ====== */
+/* ====== DATA (mitra resmi) ====== */
 const D=[
-{id:1,t:'date',ex:true,n:'Cozy Café Date',by:'Kopi Senja',loc:'Pontianak',a:150,b:300,cat:'dining',unit:'per_couple',tags:['cafe','popular'],e:'☕',bg:'#f6d3b8,#e9a98a',dur:{id:'2–3 jam',en:'2–3 hours'},occ:['casual','anniv','first'],
- link:{id:'Lihat Menu Kafe',en:'View Café Menu'},
- box:{id:'Membuka menu resmi mitra. Kamu memilih menu sendiri.',en:"Opens the partner's official menu. You choose your own menu."},
- note:{id:'Perkiraan biaya makanan dan minuman. Harga akhir tergantung menu yang kamu pilih.',en:'Estimated cost for food & drinks. Final price depends on your selected menu.'},
- desc:{id:'Tempat yang nyaman untuk pasangan yang ingin menikmati makanan enak dan waktu berkualitas bersama. Kami bisa bantu reservasi; menu kamu pilih sendiri.',en:'A cozy place for couples who want to enjoy good food and quality time together. We can help with the reservation; you choose your own menu.'}},
 {id:2,t:'date',n:'Rooftop Dinner',by:'Hotel Harmony Inn',img:'harmony dinner 1.jpeg',detailImg:'harmony inn 2.jpeg',menuImg:'menu couple harmony inn.jpeg',url:HARMONY_IG,ig:HARMONY_IG,loc:'Pontianak',a:350,b:500,cat:'dining',unit:'per_couple',tags:['restaurant','rooftop','veg'],e:'🌇',bg:'#f9c7a6,#d97b94',occ:['anniv','surprise'],
  link:{id:'Lihat Instagram Hotel',en:'View Hotel Instagram'},
  box:{id:'Membuka Instagram resmi mitra. Kamu memilih menu sendiri.',en:"Opens the partner's official Instagram. You choose your own menu."},
@@ -520,17 +522,35 @@ const D=[
  desc:{id:'Tempat nongkrong yang nyaman untuk menikmati kopi dan menghabiskan waktu bersama pasangan. Tidak hanya cocok untuk coffee date santai, Atmos Brew juga menawarkan pengalaman dinner melalui pilihan menu makanan dari Borneo Sky Rooftop & Cafe.',en:'A cozy hangout spot to enjoy coffee and spend time with your partner. Not only perfect for a relaxed coffee date, Atmos Brew also offers a dinner experience through the food menu from Borneo Sky Rooftop & Cafe.'},
  catalogs:[
   {label:{id:'Atmos Brew · Kopi & Minuman',en:'Atmos Brew · Coffee & Beverages'},file:'atmos-brew-menu.jpg',type:'img'},
-  {label:{id:'Borneo Sky Rooftop & Cafe · Makanan & Minuman',en:'Borneo Sky Rooftop & Cafe · Food & Drinks'},file:'borneo-sky-menu.pdf',type:'pdf'}]}
+  {label:{id:'Borneo Sky Rooftop & Cafe · Makanan & Minuman',en:'Borneo Sky Rooftop & Cafe · Food & Drinks'},file:'borneo-sky-menu.pdf',type:'pdf'}]},
+/* Cozy Café Date: dua mitra resmi (Rigu Ragi, Rumah Kita). Ditampilkan lewat kartu "Cozy Café Date" di Explore. */
+{id:8,t:'date',csc:true,n:'Rigu Ragi',img:'rr luar.jpeg',inner:'rr dalam.jpeg',logo:'riguragi.jpg',url:RR_IG,ig:RR_IG,map:RR_MAP,loc:'Pontianak',a:18,b:58,cat:'dining',unit:'per_item',tags:['coffee','cafe'],e:'☕',bg:'#f3d6c6,#c9876f',occ:['casual','anniv','first'],
+ note:{id:'Kisaran harga per item makanan dan minuman. Harga akhir tergantung menu yang kamu pilih.',en:'Price range per food and drink item. Final price depends on your selected menu.'},
+ desc:{id:'Coffee shop & café di Pontianak untuk menikmati minuman dan roti bersama pasangan. Lihat menu lengkapnya melalui katalog resmi mitra.',en:'A coffee shop & café in Pontianak to enjoy drinks and bakes with your partner. See the full menu in the partner’s official catalog.'},
+ dinein:[
+  {h:{id:'Lantai 1',en:'1st Floor'},l:[{id:'Tidak ada batasan durasi dine-in.',en:'No dine-in time limit.'},{id:'Pengunjung bebas menikmati waktu sampai jam operasional berakhir.',en:'Guests may stay until closing time.'}]},
+  {h:{id:'Lantai 2',en:'2nd Floor'},l:[{id:'Durasi dine-in maksimal 90 menit.',en:'Dine-in is limited to a maximum of 90 minutes.'}]},
+  {h:{id:'Extra Time – Lantai 2',en:'Extra Time – 2nd Floor'},l:[{id:'Untuk memperpanjang waktu, pengunjung harus melakukan pembelian tambahan sebesar 50% dari total pembelian sebelumnya.',en:'To extend your time, guests must make an additional purchase equal to 50% of the previous total purchase.'},{id:'Tambahan waktu yang diberikan tetap 90 menit.',en:'Each extension adds another 90 minutes.'},{id:'Berlaku untuk setiap perpanjangan sesuai ketentuan mitra.',en:'Applies to every extension, according to the partner’s terms.'}]}],
+ catalogs:[
+  {label:{id:'Menu Roti & Makanan',en:'Bakery & Food Menu'},file:'menu rr roti.jpeg',type:'img'},
+  {label:{id:'Menu Minuman',en:'Drinks Menu'},file:'menu rr.jpeg',type:'img'}]},
+{id:9,t:'date',csc:true,n:'Rumah Kita',img:'rumah kita luar.jfif',inner:'rumah kita dalam.jfif',logo:'rumah kita logo.jpg',url:RK_IG,ig:RK_IG,map:RK_MAP,loc:'Pontianak',a:15,b:36,cat:'dining',unit:'per_item',tags:['coffee','cafe'],e:'☕',bg:'#f6dcc8,#d49a7c',occ:['casual','anniv','first'],
+ note:{id:'Kisaran harga per item makanan dan minuman. Harga akhir tergantung menu yang kamu pilih.',en:'Price range per food and drink item. Final price depends on your selected menu.'},
+ desc:{id:'Coffee shop & café di Pontianak untuk menikmati waktu santai bersama pasangan. Lihat menu minuman dan makanannya melalui katalog resmi mitra.',en:'A coffee shop & café in Pontianak to enjoy a relaxed time with your partner. See the drinks and food menus in the partner’s official catalog.'},
+ catalogs:[
+  {label:{id:'Menu Minuman',en:'Drinks Menu'},file:'menu rumah kita.jpeg',type:'img'},
+  {label:{id:'Menu Makanan',en:'Food Menu'},file:'menu rumah kita 2.jpeg',type:'img'}]}
 ];
-/* Daftar mitra tampil sebagai contoh (7 mitra). Mitra tanpa url belum punya link. */
+/* Daftar mitra resmi. Mitra tanpa url belum punya link. */
 const P=[
 {n:'Oh Jemari',e:'🎁',role:'role_gift',logo:'oh-jemari-logo.jpeg',url:OJ_IG},
-{n:'Kopi Senja',e:'☕',role:'role_cafe'},
 {n:'AB Gaming',e:'🎮',role:'role_game',logo:'AB GAMING.jpeg',url:AB_SITE},
 {n:'Bloomcha',e:'💐',role:'role_florist',logo:'bloomcha logo.jpeg',url:'https://www.instagram.com/bloomcha.id/'},
 {n:'Hotel Harmony Inn',e:'🌇',role:'role_rest',logo:'Harmony inn.jpeg',url:HARMONY_IG},
 {n:'Picnic Pontianak',e:'🧺',role:'role_exp'},
-{n:'Atmos Brew by Borneo Sky',e:'☕',role:'role_coffee',logo:ATMOS_LOGO,url:ATMOS_IG}
+{n:'Atmos Brew by Borneo Sky',e:'☕',role:'role_coffee',logo:ATMOS_LOGO,url:ATMOS_IG},
+{n:'Rigu Ragi',e:'☕',role:'role_cscafe',logo:'riguragi.jpg',url:RR_IG},
+{n:'Rumah Kita',e:'☕',role:'role_cscafe',logo:'rumah kita logo.jpg',url:RK_IG}
 ];
 
 /* ====== UTIL ====== */
@@ -545,7 +565,7 @@ const rng=(a,b)=>a===b?rp(a):rp(a)+' – '+rp(b);
 const wa=txt=>WA+encodeURIComponent(txt);
 const ext=u=>`href="${u}" target="_blank" rel="noopener"`;
 try{const fv=JSON.parse(localStorage.getItem('pmd_fav')||'{}');if(fv&&typeof fv==='object')S.fav=fv}catch(e){}
-const favCount=()=>Object.keys(S.fav).filter(k=>S.fav[k]).length;
+const favCount=()=>Object.keys(S.fav).filter(k=>S.fav[k]&&D.some(i=>i.id==k)).length;
 function toggleFav(id){if(S.fav[id])delete S.fav[id];else S.fav[id]=true;try{localStorage.setItem('pmd_fav',JSON.stringify(S.fav))}catch(e){}render()}
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const fmtDate=d=>{try{return new Date(d+'T00:00:00').toLocaleDateString(S.lang==='id'?'id-ID':'en-GB',{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
@@ -568,12 +588,12 @@ const key=(e,fn)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}};
 const avatar=p=>p.logo?`<img src="${src(p.logo)}" alt="" onerror="this.parentNode.textContent='${p.e}'">`:p.e;
 
 /* ====== KATALOG (modal PDF / gambar) ====== */
-/* Dipakai oleh listing yang punya daftar `catalogs` (saat ini Atmos Brew). Desktop: PDF tampil di dalam halaman. Mobile: PDF dibuka di tab baru agar mudah di-scroll dan di-zoom. */
+/* Dipakai oleh listing yang punya daftar `catalogs` (Atmos Brew, Rigu Ragi, Rumah Kita). Desktop: PDF tampil di dalam halaman. Mobile: PDF dibuka di tab baru agar mudah di-scroll dan di-zoom. */
 let CATSEL=null;
 const catMobile=()=>matchMedia('(max-width:760px), (pointer:coarse)').matches;
 function catView(){
  const i=D.find(x=>x.id==CATSEL.id),c=i.catalogs[CATSEL.idx],u=src(c.file),lb=esc(L(c.label));
- const open=`<a class="btn o" style="align-self:flex-start;padding:8px 18px" ${ext(u)}>${t('cat_open')}</a>`;
+ const open=i.csc?'':`<a class="btn o" style="align-self:flex-start;padding:8px 18px" ${ext(u)}>${t('cat_open')}</a>`;
  const body=c.type==='pdf'
   ?(catMobile()?`<p class="note" style="margin:0">${t('cat_mob')}</p><a class="btn block" ${ext(u)}>${t('cat_open')}</a>`:`<iframe src="${u}#view=FitH" title="${lb}"></iframe>${open}`)
   :`<img src="${u}" alt="${lb}">${open}`;
@@ -617,6 +637,15 @@ function romanticDinnerCard(){
  <div class="img" style="height:190px;background:#3a202b"><img src="${src('romantic dinner.jfif')}" alt="Romantic Dinner" onerror="this.style.display='none'"></div>
  <div class="body"><h3>${t('rom_h')}</h3><div class="loc">📍 Pontianak · ${t('kind_date')}</div>
  <p style="color:var(--mut);margin:6px 0 0">${t('rom_p')}</p>
+ <p style="color:var(--pink);font-weight:600;font-size:14px;margin:14px 0 0">${t('rom_detail')} →</p></div></article>`;
+}
+
+/* Kartu kategori Cozy Café Date (thumbnail utama: cozy cafe date.jpg) */
+function cozyCafeCard(){
+ return `<article class="card item" role="link" tabindex="0" onclick="go('cozyCafe')" onkeydown="key(event,()=>go('cozyCafe'))">
+ <div class="img" style="height:190px;background:#3a202b"><img src="${src('cozy cafe date.jpg')}" alt="Cozy Café Date" onerror="this.style.display='none'"></div>
+ <div class="body"><h3>${t('cozy_h')}</h3><div class="loc">📍 Pontianak · ${t('kind_date')}</div>
+ <p style="color:var(--mut);margin:6px 0 0">${t('cozy_p')}</p>
  <p style="color:var(--pink);font-weight:600;font-size:14px;margin:14px 0 0">${t('rom_detail')} →</p></div></article>`;
 }
 
@@ -707,10 +736,12 @@ explore(){
   if(S.cat==='photobooth') return false;
   return true;
  };
- const l=D.filter(i=>![2,7].includes(i.id)&&matchesCategory(i)&&(!S.bud||(S.bud==='1'?i.a<100:S.bud==='2'?(i.a<300&&i.b>=100):S.bud==='3'?(i.a<500&&i.b>=300):i.b>=500)));
  const budOK=i=>!S.bud||(S.bud==='1'?i.a<100:S.bud==='2'?(i.a<300&&i.b>=100):S.bud==='3'?(i.a<500&&i.b>=300):i.b>=500);
+ const GROUPED=[2,7,8,9];
+ const l=D.filter(i=>!GROUPED.includes(i.id)&&matchesCategory(i)&&budOK(i));
  const showRomantic=(S.cat==='all'||S.cat==='dining')&&D.some(i=>[2,7].includes(i.id)&&budOK(i));
- const cards=(showRomantic?[romanticDinnerCard()]:[]).concat(l.map(card));
+ const showCozy=(S.cat==='all'||S.cat==='dining')&&D.some(i=>[8,9].includes(i.id)&&budOK(i));
+ const cards=(showRomantic?[romanticDinnerCard()]:[]).concat(showCozy?[cozyCafeCard()]:[]).concat(l.map(card));
  const emptyPhotobooth=S.cat==='photobooth';
  return `<h1 style="font-size:46px">${t('ex_h')}</h1><p style="color:var(--mut)">${t('ex_p')}</p>
  <div class="filters">
@@ -744,19 +775,45 @@ romanticDinner(){
  </div>
  <div class="experience-note">${t('rom_note')}</div>`;
 },
+
+/* Halaman pilihan venue Cozy Café Date (konsep sama seperti Romantic Dinner) */
+cozyCafe(){
+ const venues=D.filter(x=>[8,9].includes(x.id));
+ return `<button class="loc" style="cursor:pointer;background:none;border:0;color:var(--mut);padding:0;font-size:14px" onclick="go('explore')">${t('back')}</button>
+ <section class="experience-hero">
+  <div><span class="tag">${t('kind_date')}</span>
+   <h1 style="font-size:clamp(38px,5vw,54px);margin:10px 0">${t('cozy_h')}</h1>
+   <p style="color:var(--mut)">${t('cozy_p')}</p>
+  </div>
+ </section>
+ <h2 style="margin-top:34px">${t('cozy_choose')}</h2>
+ <div class="venue-grid">
+  ${venues.map(v=>`<button class="venue-card" onclick="go('detail',${v.id})">
+   <img src="${src(v.img)}" alt="${esc(v.n)}">
+   <div class="venue-copy"><h3>${v.n}</h3><p>${t('cs_cafe')}</p><p style="margin-top:4px">📍 ${v.loc}</p><span class="price-kind">${rng(v.a,v.b)} ${t(v.unit)}</span><span class="price-sub">${t('est_budget')}</span><p style="margin-top:12px;color:var(--pink);font-weight:600">${t('rom_detail')} →</p></div>
+  </button>`).join('')}
+ </div>
+ <div class="experience-note">${t('cozy_note')}</div>`;
+},
 detail(){
   const i=D.find(x=>x.id==S.sel)||D[0],g=i.t==='gift';
   const im=i.detailImg||i.img;
   const harmonyMap='https://www.google.com/maps/place/Hotel+Harmony+In+%26+Karaoke/@-0.0925676,109.3445931,767m/data=!3m1!1e3!4m9!3m8!1s0x2e1d59f0f17b4697:0xa64e6d9d09e62adf!5m2!4m1!1i2!8m2!3d-0.092573!4d109.347168!16s%2Fg%2F1pztq3wq4?entry=ttu';
   const igName=i.id===2?'Hotel Harmony Inn':i.n;
-  return `<button class="loc" style="cursor:pointer;background:none;border:0;color:var(--mut);padding:0;font-size:14px" onclick="go('explore')">${t('back')}</button>
-  <div class="detail"><div class="img" style="background:linear-gradient(135deg,${i.bg})">${im?`<img src="${src(im)}" alt="${esc(i.n)}" onerror="this.outerHTML='${i.e}'">`:i.e}</div><div>
-  <span class="tag">${g?t('kind_gift'):t('kind_date')}</span><span class="tag">${t('c_'+i.cat)}</span>
+  const mainImg=`<div class="img" style="background:linear-gradient(135deg,${i.bg})">${im?`<img src="${src(im)}" alt="${esc(i.n)}" onerror="this.outerHTML='${i.e}'">`:i.e}</div>`;
+  const leftCol=i.inner?`<div>${mainImg}<div class="experience-photo" style="height:240px;margin-top:14px"><img src="${src(i.inner)}" alt="${esc(i.n)}" onerror="this.parentNode.style.display='none'"></div></div>`:mainImg;
+  const backTo=i.csc?'cozyCafe':'explore';
+  const backLbl=i.csc?'← '+t('cozy_h'):t('back');
+  return `<button class="loc" style="cursor:pointer;background:none;border:0;color:var(--mut);padding:0;font-size:14px" onclick="go('${backTo}')">${backLbl}</button>
+  <div class="detail">${leftCol}<div>
+  ${i.logo?`<div class="av" style="margin:0 0 12px;width:72px;height:72px;background:#fff"><img src="${src(i.logo)}" alt="${esc(i.n)}" style="object-fit:contain" onerror="this.parentNode.style.display='none'"></div>`:''}
+  <span class="tag">${g?t('kind_gift'):t('kind_date')}</span><span class="tag">${i.csc?t('cs_cafe'):t('c_'+i.cat)}</span>
   <h1 style="font-size:44px;margin-top:8px">${i.n}</h1>
   <div class="loc" style="margin-top:6px">${i.by?t('by')+' '+i.by+' ':''}${i.ex?'':`<span class="badge">${t('official')}</span> `}· 📍 ${i.loc}</div>
   <div class="est" style="margin-top:16px"><span class="pill ${g?'p-prod':'p-est'}">${g?t('est_price'):t('est_budget')}</span><b style="font-size:26px">${rng(i.a,i.b)} ${i.unit?t(i.unit):''}</b><i>${L(i.note)}</i></div>
   ${g?'':`<div class="facts">${i.dur?`<div><small>${t('duration')}</small>${L(i.dur)}</div>`:''}<div><small>${t('bestfor')}</small>${i.occ.map(o=>t('o_'+o)).join(', ')}</div><div><small>${t('location')}</small>${i.loc}</div></div>`}
   <p>${L(i.desc)}</p>
+  ${i.dinein?`<div class="card" style="padding:14px 16px;margin-top:16px"><b>${t('dine_h')}</b>${i.dinein.map(s=>`<div style="padding-top:12px"><div style="font-weight:600">${L(s.h)}</div><ul style="margin:4px 0 0;padding-left:18px;color:var(--mut);font-size:13px">${s.l.map(x=>`<li>${L(x)}</li>`).join('')}</ul></div>`).join('')}</div>`:''}
   ${i.id===2?`<div style="padding-top:14px"><b>${t('pkg_h')}</b><div style="font-size:18px;font-weight:600;margin-top:4px">${rng(350,500)} ${t('per_couple')}</div><small style="color:var(--mut)">${t('pkg_note')}</small></div>
   <div style="padding-top:14px"><b>${t('ala_h')}</b><div style="font-weight:600;margin-top:4px">${i.ala}</div><small style="color:var(--mut)">${t('ala_note')}</small></div>
   <div style="padding-top:14px"><b>${t('veg_h')}</b><div style="font-weight:600;margin-top:4px">${i.veg}</div><small style="color:var(--mut)">${t('veg_note')}</small></div>`:''}
@@ -764,8 +821,9 @@ detail(){
   <button class="btn block" onclick="go('plan')">${g?t('add_plan'):t('plan_this')}</button>
   <button class="btn o block" onclick="toggleFav(${i.id})">${S.fav[i.id]?t('fav_saved'):t('fav_add')}</button>
   ${i.menuImg?`<a class="btn o block" href="${src(i.menuImg)}" target="_blank" rel="noopener">${t('view_pkg')}</a>`:''}
-  ${i.catalogs?`<button class="btn o block" type="button" onclick="openCatalog(${i.id})">${t('cat_btn')}</button>`:''}
+  ${i.catalogs?`<button class="btn o block" type="button" onclick="openCatalog(${i.id})">${i.csc?t('view_menu'):t('cat_btn')}</button>`:''}
   ${i.id===7?`<a class="btn o block" ${ext(ATMOS_MAP)}>${t('view_loc')}</a>`:''}
+  ${i.csc&&i.map?`<a class="btn o block" ${ext(i.map)}>${t('view_loc')}</a>`:''}
   ${i.id===3?`<a class="btn o block" ${ext(i.url)}>${t('view_price')}</a>`:''}
   ${i.id===5?`<a class="btn o block" ${ext(i.url)}>${t('view_catalog')}</a>`:''}
   ${i.id===6?`<a class="btn o block" ${ext(i.url)}>${t('view_catprice')}</a><a class="btn o block" ${ext('https://www.google.com/maps/search/?api=1&query=Jl.+Uray+Bawadi+No.82a%2C+Sungai+Bangkong%2C+Pontianak+Kota%2C+Kalimantan+Barat+78113')}>${t('view_loc')}</a>`:''}
@@ -827,7 +885,7 @@ function submitPlan(form){
 }
 
 function render(){
- const k=S.view,nk=k==='detail'?'explore':(k==='rec'||k==='premium')?'plan':k;
+ const k=S.view,nk=(k==='detail'||k==='cozyCafe'||k==='romanticDinner')?'explore':(k==='rec'||k==='premium')?'plan':k;
  document.documentElement.lang=S.lang;
  document.getElementById('langbtn').textContent=S.lang==='id'?'EN':'ID';
  document.getElementById('nav').innerHTML=['home','explore','favs','plan','partners','about'].map(n=>`<button class="${nk===n?'on':''}" ${nk===n?'aria-current="page"':''} onclick="go('${n}')">${t('n_'+n)}${n==='favs'&&favCount()?' ('+favCount()+')':''}</button>`).join('');
